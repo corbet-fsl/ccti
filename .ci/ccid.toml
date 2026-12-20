@@ -10,11 +10,7 @@ actions = ["fmt", "test", "clippy"]
 kind = "pack"
 crates = "."
 
-[release]
-kind = "library"
-version = "Cargo.toml"
-registries = ["crates"]
-build = ["pack"]
+[publish]
 
 [render]
 render_schema = 3

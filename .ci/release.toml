@@ -1,0 +1,13 @@
+schema = 1
+
+[[program]]
+name = "ccti"
+kind = "library"
+version = "Cargo.toml"
+build = ["ccid", "check", "--repo", ".", "--check", "pack"]
+channels = ["crates"]
+
+[[program.packages]]
+registry = "crates"
+name = "ccti"
+file = "ccti-{version}.crate"
