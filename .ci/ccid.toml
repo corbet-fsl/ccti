@@ -19,4 +19,4 @@ scheduler = "forgejo"
 runs_on = "linux"
 checks = ["rust"]
 workflow = "ci"
-command = ["bash", ".ci/run-job.sh"]
+command = ["ccid:run-declared-checks"]
